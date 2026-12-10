@@ -49,3 +49,5 @@
 - [ ] إعادة تشغيل الإعلانات — ينتظر رقم منطقة Monetag الخاص بالمالك؛ السحب للمحفظة يُضبط من حساب Monetag.
 
 - [ ] خلفية 3D بلون مميز لكل الصفحات.
+
+- [ ] Reconnect Telegram after the newest workspace move.
