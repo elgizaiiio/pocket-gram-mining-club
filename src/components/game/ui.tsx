@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 import { COIN_IMAGE } from "@/lib/game/catalog";
 import type { Hue } from "@/lib/game/types";
 import { gameAsset } from "@/lib/game-assets";
+import stallionAsset from "@/assets/stallion-3d.webp.asset.json";
 
 /** Glossy 3D object, re-tinted with the grayscale + colour-blend trick. */
 export function TintedObject({
@@ -19,7 +20,7 @@ export function TintedObject({
   natural?: boolean | undefined;
 }) {
   src = gameAsset(src);
-  if (natural) return <img src={src} alt={alt} className={cn("object-contain", className)} draggable={false} />;
+  if (natural || src === stallionAsset.url) return <img src={src} alt={alt} className={cn("object-contain", className)} draggable={false} />;
   return (
     <span
       className={cn("tint-obj", className)}

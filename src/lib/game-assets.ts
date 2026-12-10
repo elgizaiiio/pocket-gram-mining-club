@@ -1,8 +1,4 @@
-import asset0 from "@/assets/crew-mira.webp.asset.json";
-import asset1 from "@/assets/crew-pip.webp.asset.json";
-import asset2 from "@/assets/crew-rex.webp.asset.json";
-import asset3 from "@/assets/crew-volt.webp.asset.json";
-import asset4 from "@/assets/crew-zenith.webp.asset.json";
+import stallionAsset from "@/assets/stallion-3d.webp.asset.json";
 import asset5 from "@/assets/nav-friends.webp.asset.json";
 import asset6 from "@/assets/nav-mine.webp.asset.json";
 import asset7 from "@/assets/nav-quests.webp.asset.json";
@@ -23,11 +19,11 @@ import asset21 from "@/assets/talon-icon.png.asset.json";
 import asset22 from "@/assets/welcome.jpg.asset.json";
 
 const GAME_ASSETS: Record<string, string> = {
-  "/game/crew-mira.webp": asset0.url,
-  "/game/crew-pip.webp": asset1.url,
-  "/game/crew-rex.webp": asset2.url,
-  "/game/crew-volt.webp": asset3.url,
-  "/game/crew-zenith.webp": asset4.url,
+  "/game/crew-mira.webp": stallionAsset.url,
+  "/game/crew-pip.webp": stallionAsset.url,
+  "/game/crew-rex.webp": stallionAsset.url,
+  "/game/crew-volt.webp": stallionAsset.url,
+  "/game/crew-zenith.webp": stallionAsset.url,
   "/game/nav-friends.webp": asset5.url,
   "/game/nav-mine.webp": asset6.url,
   "/game/nav-quests.webp": asset7.url,

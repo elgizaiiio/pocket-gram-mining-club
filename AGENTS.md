@@ -38,3 +38,5 @@ use the editor.
 - Never redirect the production Telegram bot or schedule to this project until the owner is ready to cut over.
 
 - Keep disabled advertising fail-closed: never load an ad SDK, invoke providers, or fabricate ad-view credits; normal claims call their authenticated services directly.
+
+- Resolve all legacy crew image paths through the shared character asset map and render replacement portraits in natural colors so every page stays consistent without changing crew IDs or bonuses.
