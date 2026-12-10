@@ -19,7 +19,7 @@ export function TintedObject({
   natural?: boolean | undefined;
 }) {
   src = gameAsset(src);
-  if (natural || isCrewAsset(src)) return <img src={src} alt={alt} className={cn("object-contain", className)} draggable={false} />;
+  if (natural || isCrewAsset(src)) return <img src={src} alt={alt} className={cn("object-contain", isCrewAsset(src) && "horse-fire", className)} draggable={false} />;
   return (
     <span
       className={cn("tint-obj", className)}

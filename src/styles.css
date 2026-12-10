@@ -289,3 +289,8 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; transition-duration: 0.001ms !important; }
 }
+
+/* Static flame-like halo: no flashing or automatic animation. */
+.horse-fire {
+  filter: drop-shadow(0 -4px 4px var(--tint-orange)) drop-shadow(0 4px 8px var(--lemon-deep));
+}

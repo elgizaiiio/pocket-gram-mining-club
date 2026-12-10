@@ -1,5 +1,5 @@
 import talonCoinAsset from "@/assets/talon-coin.png.asset.json";
-import stallionAsset from "@/assets/horse-royal.webp.asset.json";
+import stallionAsset from "@/assets/ember-royal.webp.asset.json";
 import type { Econ, Hue } from "./types";
 import { gameAsset } from "../game-assets";
 
