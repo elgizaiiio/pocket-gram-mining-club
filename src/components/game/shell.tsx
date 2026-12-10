@@ -2,7 +2,7 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { cn } from "@/lib/utils";
 import { fmtTalon } from "@/lib/game/format";
-import { COIN_IMAGE } from "@/lib/game/catalog";
+import { APP_LOGO } from "@/lib/game/catalog";
 import { haptic } from "@/lib/telegram-webapp";
 import { useGame } from "@/lib/game/use-game";
 import { Coin, TintedObject } from "./ui";
@@ -67,7 +67,7 @@ export function TopBar() {
       <div className="glass-strong flex items-center justify-between gap-3 rounded-[26px] p-2">
         <div className="flex min-w-0 items-center gap-2.5">
           <div className="grid size-10 shrink-0 place-items-center overflow-hidden rounded-full bg-ink text-sm font-extrabold text-cream shadow-ink">
-            {me?.photo ? <img src={me.photo} alt="" className="size-full object-cover" /> : (me?.name?.[0] ?? "T")}
+            {me?.photo ? <img src={me.photo} alt="" className="size-full object-cover" /> : <img src={APP_LOGO} alt="ONYX Stallion" width={40} height={40} className="size-full object-cover" />}
           </div>
           <div className="min-w-0">
             <div className="truncate text-[15px] font-extrabold leading-tight tracking-tight">{me?.name ?? "TALON"}</div>
@@ -99,7 +99,7 @@ export function Splash({ error }: { error?: string }) {
   return (
     <div className="app-bg grid min-h-[100dvh] place-items-center px-8 text-center">
       <div className="animate-rise">
-        <img src={COIN_IMAGE} alt="" className="mx-auto size-28 object-contain" />
+        <img src={APP_LOGO} alt="ONYX Stallion" width={112} height={112} fetchPriority="high" className="mx-auto size-28 rounded-3xl object-contain" />
         <div className="display mt-6 text-[52px]">TALON</div>
         <p className="mt-2 text-[15px] font-semibold text-muted-foreground">{error ?? "Warming up your servers…"}</p>
       </div>

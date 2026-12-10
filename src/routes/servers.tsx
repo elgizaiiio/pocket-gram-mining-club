@@ -190,7 +190,7 @@ function ServersPage() {
           const hue = (["lemon", "peach", "sage", "rose", "lemon"] as const)[i % 5]!;
           return (
             <Panel key={c.id} hue={hue} className="flex items-center gap-4 p-4">
-              <img src={c.image} alt={c.name} width={80} height={80} loading="lazy" className="size-20 shrink-0 rounded-2xl object-contain drop-shadow-[0_10px_16px_oklch(0.17_0.004_90/0.25)]" />
+              <img src={c.image} alt={c.name} width={96} height={96} loading="lazy" className="size-24 shrink-0 rounded-2xl object-contain drop-shadow-[0_10px_16px_oklch(0.17_0.004_90/0.25)]" />
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-2">
                   <div className="text-[18px] font-extrabold tracking-tight">{c.name}</div>

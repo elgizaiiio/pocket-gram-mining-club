@@ -39,4 +39,6 @@ use the editor.
 
 - Keep disabled advertising fail-closed: never load an ad SDK, invoke providers, or fabricate ad-view credits; normal claims call their authenticated services directly.
 
-- Resolve all legacy crew image paths through the shared character asset map and render replacement portraits in natural colors so every page stays consistent without changing crew IDs or bonuses.
+- Resolve all legacy crew image paths through the shared character asset map and render replacement character artwork in natural colors so every page stays consistent without changing crew IDs or bonuses.
+
+- Keep the app horse logo separate from TALON currency artwork so rebranding does not change token imagery.

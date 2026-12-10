@@ -1,4 +1,9 @@
-import stallionAsset from "@/assets/stallion-3d.webp.asset.json";
+import ivoryAsset from "@/assets/horse-ivory.webp.asset.json";
+import stallionAsset from "@/assets/horse-royal.webp.asset.json";
+import silverAsset from "@/assets/horse-lemon.webp.asset.json";
+import copperAsset from "@/assets/horse-peach.webp.asset.json";
+import pearlAsset from "@/assets/horse-sage.webp.asset.json";
+import goldAsset from "@/assets/horse-rose.webp.asset.json";
 import asset5 from "@/assets/nav-friends.webp.asset.json";
 import asset6 from "@/assets/nav-mine.webp.asset.json";
 import asset7 from "@/assets/nav-quests.webp.asset.json";
@@ -15,15 +20,14 @@ import asset17 from "@/assets/srv-8.webp.asset.json";
 import asset18 from "@/assets/srv-9.webp.asset.json";
 import asset19 from "@/assets/talon-coin.png.asset.json";
 import asset20 from "@/assets/talon-coin.webp.asset.json";
-import asset21 from "@/assets/talon-icon.png.asset.json";
 import asset22 from "@/assets/welcome.jpg.asset.json";
 
 const GAME_ASSETS: Record<string, string> = {
-  "/game/crew-mira.webp": stallionAsset.url,
-  "/game/crew-pip.webp": stallionAsset.url,
-  "/game/crew-rex.webp": stallionAsset.url,
-  "/game/crew-volt.webp": stallionAsset.url,
-  "/game/crew-zenith.webp": stallionAsset.url,
+  "/game/crew-mira.webp": pearlAsset.url,
+  "/game/crew-pip.webp": ivoryAsset.url,
+  "/game/crew-rex.webp": copperAsset.url,
+  "/game/crew-volt.webp": silverAsset.url,
+  "/game/crew-zenith.webp": goldAsset.url,
   "/game/nav-friends.webp": asset5.url,
   "/game/nav-mine.webp": asset6.url,
   "/game/nav-quests.webp": asset7.url,
@@ -40,7 +44,7 @@ const GAME_ASSETS: Record<string, string> = {
   "/game/srv-9.webp": asset18.url,
   "/game/talon-coin.png": asset19.url,
   "/game/talon-coin.webp": asset20.url,
-  "/game/talon-icon.png": asset21.url,
+  "/game/talon-icon.png": stallionAsset.url,
   "/game/welcome.jpg": asset22.url,
 };
 
@@ -50,4 +54,8 @@ export function gameAsset(path: string): string {
 
 export function bundledGameAsset(path: string): string | undefined {
   return GAME_ASSETS[path];
+}
+
+export function isCrewAsset(url: string): boolean {
+  return [stallionAsset.url, ivoryAsset.url, silverAsset.url, copperAsset.url, pearlAsset.url, goldAsset.url].includes(url);
 }
