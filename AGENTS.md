@@ -28,3 +28,11 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported TALON architecture
+- Keep the TanStack file router and pinned platform versions; source pages map to real file routes.
+- Preserve Telegram signed initData authentication and server-only tln_* access; browser preview must not mutate real balances.
+- Keep imported media in CDN asset pointers with a legacy /game/* compatibility route so stored image paths remain valid.
+- Use the AI Gateway SDK only in server modules and preserve the source models for channel posts.
+- Authenticate the scheduler with the managed cron verifier before data changes or provider calls.
+- Never redirect the production Telegram bot or schedule to this project until the owner is ready to cut over.
