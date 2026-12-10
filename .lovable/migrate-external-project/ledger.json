@@ -6,15 +6,15 @@
       "capability": "code",
       "source": "GitHub main 01c97e4",
       "outcome": "import",
-      "status": "pending",
-      "next_action": "Copy safe source and verify all routes"
+      "status": "verified",
+      "next_action": "All five player pages and admin gate exercised in browser; build OK"
     },
     {
       "capability": "schema",
       "source": "tln_* migrations",
       "outcome": "migrate to connected Supabase",
-      "status": "pending",
-      "next_action": "Create source schema without touching existing lumi_* tables; Lovable Cloud enablement unavailable in this project"
+      "status": "verified",
+      "next_action": "16 tln tables, 91 servers, 5 crew and 25 tasks created; existing tables retained"
     },
     {
       "capability": "records",
@@ -34,29 +34,29 @@
       "capability": "authorization",
       "source": "Telegram signature and server role checks",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Verify denial paths"
+      "status": "partial",
+      "next_action": "Signed initData tamper rejection tested; admin and demo gates exercised; real Telegram isolation needs signed launch"
     },
     {
       "capability": "uploaded file bytes",
       "source": "Bundled game art; storage objects absent",
       "outcome": "preserve bundled, import storage exports",
-      "status": "pending",
-      "next_action": "Upload bundled art; existing storage bytes require export"
+      "status": "partial",
+      "next_action": "23 bundled assets uploaded and original coin preserved; source storage bytes pending export"
     },
     {
       "capability": "external providers",
       "source": "Telegram, Monetag, TON Connect, TONAPI, Dexscreener, Lovable AI",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Telegram credentials missing; verify safe paths only"
+      "status": "partial",
+      "next_action": "Dexscreener live price rendered; wallet manifest verified; Telegram, rewarded ads, paid flows and AI delivery require live verification"
     },
     {
       "capability": "public endpoints",
       "source": "Telegram webhook, cron, media, TON manifest",
       "outcome": "preserve",
-      "status": "pending",
-      "next_action": "Protect cron with managed secret"
+      "status": "partial",
+      "next_action": "Unauthenticated cron denied; TON manifest and legacy icon exercised; webhook/storage live delivery pending"
     },
     {
       "capability": "callbacks",
@@ -90,8 +90,8 @@
       "capability": "verification",
       "source": "Source tests + browser",
       "outcome": "verify",
-      "status": "pending",
-      "next_action": "Run tests and inspect all pages; paid actions and Telegram session require owner"
+      "status": "partial",
+      "next_action": "21 tests pass; desktop/mobile pages verified; signed create/update/delete and on-chain payment need owner session"
     }
   ]
 }
