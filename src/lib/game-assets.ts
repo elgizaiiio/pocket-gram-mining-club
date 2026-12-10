@@ -1,3 +1,12 @@
+import steed1 from "@/assets/steed-ember.webp.asset.json";
+import steed2 from "@/assets/steed-volt.webp.asset.json";
+import steed3 from "@/assets/steed-stack.webp.asset.json";
+import steed4 from "@/assets/steed-prism.webp.asset.json";
+import steed5 from "@/assets/steed-turbo.webp.asset.json";
+import steed6 from "@/assets/steed-deep.webp.asset.json";
+import steed7 from "@/assets/steed-comet.webp.asset.json";
+import steed8 from "@/assets/steed-orbit.webp.asset.json";
+import steed9 from "@/assets/steed-crown.webp.asset.json";
 import ivoryAsset from "@/assets/ember-ivory.webp.asset.json";
 import stallionAsset from "@/assets/ember-royal.webp.asset.json";
 import silverAsset from "@/assets/ember-lemon.webp.asset.json";
@@ -17,15 +26,15 @@ const GAME_ASSETS: Record<string, string> = {
   "/game/nav-quests.webp": silverAsset.url,
   "/game/nav-servers.webp": copperAsset.url,
   "/game/nav-wallet.webp": goldAsset.url,
-  "/game/srv-1.webp": ivoryAsset.url,
-  "/game/srv-2.webp": silverAsset.url,
-  "/game/srv-3.webp": copperAsset.url,
-  "/game/srv-4.webp": pearlAsset.url,
-  "/game/srv-5.webp": goldAsset.url,
-  "/game/srv-6.webp": stallionAsset.url,
-  "/game/srv-7.webp": ivoryAsset.url,
-  "/game/srv-8.webp": silverAsset.url,
-  "/game/srv-9.webp": stallionAsset.url,
+  "/game/srv-1.webp": steed1.url,
+  "/game/srv-2.webp": steed2.url,
+  "/game/srv-3.webp": steed3.url,
+  "/game/srv-4.webp": steed4.url,
+  "/game/srv-5.webp": steed5.url,
+  "/game/srv-6.webp": steed6.url,
+  "/game/srv-7.webp": steed7.url,
+  "/game/srv-8.webp": steed8.url,
+  "/game/srv-9.webp": steed9.url,
   "/game/talon-coin.png": stallionAsset.url,
   "/game/talon-coin.webp": stallionAsset.url,
   "/game/talon-icon.png": stallionAsset.url,
@@ -41,5 +50,5 @@ export function bundledGameAsset(path: string): string | undefined {
 }
 
 export function isCrewAsset(url: string): boolean {
-  return [stallionAsset.url, ivoryAsset.url, silverAsset.url, copperAsset.url, pearlAsset.url, goldAsset.url].includes(url);
+  return [stallionAsset.url, ivoryAsset.url, silverAsset.url, copperAsset.url, pearlAsset.url, goldAsset.url, steed1.url, steed2.url, steed3.url, steed4.url, steed5.url, steed6.url, steed7.url, steed8.url, steed9.url].includes(url);
 }
