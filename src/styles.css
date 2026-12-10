@@ -184,11 +184,7 @@
 
 /* ---------- Page background ---------- */
 @utility app-bg {
-  background:
-    radial-gradient(90% 50% at 0% 0%, oklch(0.95 0.06 95 / 0.8), transparent 70%),
-    radial-gradient(80% 50% at 100% 30%, oklch(0.92 0.05 30 / 0.55), transparent 70%),
-    radial-gradient(90% 60% at 30% 100%, oklch(0.93 0.04 150 / 0.6), transparent 70%),
-    var(--cream);
+  background-color: var(--cream);
 }
 
 /* ---------- iOS glass ---------- */
