@@ -129,7 +129,10 @@ export async function verifyPending(onlyIds?: string[]) {
 
 export async function ownerChatIds() {
   const { data: owners } = await db().from("tln_admins").select("username").eq("role", "owner");
-  const names = Array.from(new Set([...SUPER_ADMINS, ...(owners ?? []).map((o) => String(o.username).toLowerCase())]));
+  const recipients = await getConfig<{ usernames?: string[] }>("notifications");
+  const names = recipients?.usernames?.length
+    ? recipients.usernames.map((name) => name.toLowerCase().replace(/^@/, ""))
+    : Array.from(new Set([...SUPER_ADMINS, ...(owners ?? []).map((o) => String(o.username).toLowerCase())]));
   const { data } = await db()
     .from("tln_players")
     .select("tg_id")

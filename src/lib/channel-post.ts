@@ -1,5 +1,5 @@
 /** Shared delivery policy for scheduled and manual channel posts. */
-export const CHANNEL_APP_URL = "https://t.me/Talonminibot?startapp";
+export const CHANNEL_APP_URL = "https://t.me/SilverStallionBot?startapp";
 
 export function channelCaption(headline: string, body: string) {
   const plain = `${headline}\n\n${body}`

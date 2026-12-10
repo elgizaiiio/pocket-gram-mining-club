@@ -41,4 +41,6 @@ use the editor.
 
 - Resolve all legacy crew image paths through the shared character asset map and render replacement character artwork in natural colors so every page stays consistent without changing crew IDs or bonuses.
 
-- Keep the app horse logo separate from TALON currency artwork so rebranding does not change token imagery.
+- Resolve all app illustrations and token display art through the horse asset catalog while keeping currency amounts and payment logic unchanged.
+
+- Use the shared horse asset map for page logos and transparent crew art; keep notification recipients and production bot cutover owner-approved.

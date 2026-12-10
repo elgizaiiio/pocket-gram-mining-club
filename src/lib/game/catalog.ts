@@ -1,4 +1,3 @@
-import talonCoinAsset from "@/assets/talon-coin.png.asset.json";
 import stallionAsset from "@/assets/ember-royal.webp.asset.json";
 import type { Econ, Hue } from "./types";
 import { gameAsset } from "../game-assets";
@@ -18,7 +17,7 @@ export const FAMILY_NAMES = [
 ] as const;
 
 export const familyImage = (family: number) => gameAsset(`/game/srv-${family}.webp`);
-export const COIN_IMAGE = talonCoinAsset.url;
+export const COIN_IMAGE = stallionAsset.url;
 export const APP_LOGO = stallionAsset.url;
 
 /** Storage upgrades: how long servers keep mining before a claim is needed. */

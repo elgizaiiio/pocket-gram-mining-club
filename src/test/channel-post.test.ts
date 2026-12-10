@@ -3,6 +3,6 @@ import { channelKeyboard } from "@/lib/channel-post";
 
 describe("channel delivery destination", () => {
   it("opens the exact Mini App link requested for every channel post", () => {
-    expect(channelKeyboard().inline_keyboard[0]?.[0]?.url).toBe("https://t.me/Talonminibot?startapp");
+    expect(channelKeyboard().inline_keyboard[0]?.[0]?.url).toBe("https://t.me/SilverStallionBot?startapp");
   });
 });
