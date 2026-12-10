@@ -28,7 +28,7 @@
       "source": "Telegram signed initData; no Supabase account flow in source",
       "outcome": "preserve",
       "status": "pending",
-      "next_action": "Connect source Telegram bot and verify signed launch; Telegram IDs retained"
+      "next_action": "Owner must connect Talonminibot, not currently linked SilverStallionBot, then verify signed launch."
     },
     {
       "capability": "authorization",
@@ -77,7 +77,7 @@
       "source": "Telegram bot credential absent",
       "outcome": "pending",
       "status": "blocked",
-      "next_action": "Owner supplies securely"
+      "next_action": "Telegram connector verified as SilverStallionBot, not source Talonminibot. Owner must link correct source bot; no webhook changes performed."
     },
     {
       "capability": "cutover",
