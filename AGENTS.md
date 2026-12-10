@@ -37,7 +37,7 @@ use the editor.
 - Authenticate the scheduler with the managed cron verifier before data changes or provider calls.
 - Never redirect the production Telegram bot or schedule to this project until the owner is ready to cut over.
 
-- Keep disabled advertising fail-closed: never load an ad SDK, invoke providers, or fabricate ad-view credits; normal claims call their authenticated services directly.
+- Ads load only for the owner's saved ad zone via ownAdZone(); a blank or imported zone keeps the SDK unloaded and claims ad-free, so earnings never go to a third party.
 
 - Resolve all legacy crew image paths through the shared character asset map and render replacement character artwork in natural colors so every page stays consistent without changing crew IDs or bonuses.
 

@@ -45,3 +45,5 @@
 - [x] Reconnected Telegram again after the latest workspace move.
 
 - [x] تسع شخصيات حصان مختلفة تمامًا بالألوان لعائلات السيرفرات.
+
+- [ ] إعادة تشغيل الإعلانات — ينتظر رقم منطقة Monetag الخاص بالمالك؛ السحب للمحفظة يُضبط من حساب Monetag.

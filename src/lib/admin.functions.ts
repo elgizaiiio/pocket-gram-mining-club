@@ -248,7 +248,7 @@ export const adminSaveSettings = createServerFn({ method: "POST" })
           community_url: z.string().url(),
           news_chat: z.string().min(2).max(80),
           pay_address: z.string().min(40).max(70),
-          ad_zone: z.string().min(1).max(20),
+          ad_zone: z.string().regex(/^\d{0,12}$/),
           app_url: z.string().url().optional(),
         }),
       })

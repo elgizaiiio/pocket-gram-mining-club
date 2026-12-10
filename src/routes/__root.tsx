@@ -19,6 +19,7 @@ import { GameLayout, Splash } from "@/components/game/shell";
 import { PaymentProvider } from "@/components/game/payment";
 import { bootTelegram } from "@/lib/telegram-webapp";
 import { useGame } from "@/lib/game/use-game";
+import { loadAds, preloadInApp } from "@/lib/ads";
 
 function NotFoundComponent() {
   return (
@@ -105,6 +106,12 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function GameGate({ children }: { children: ReactNode }) {
   const { data, error, refetch, isLoading } = useGame();
+  const zone = data?.demo ? null : data?.settings.adZone;
+  useEffect(() => {
+    if (!loadAds(zone)) return;
+    const t = setTimeout(() => preloadInApp(zone), 3000);
+    return () => clearTimeout(t);
+  }, [zone]);
   if (error && !data)
     return (
       <div onClick={() => refetch()}>

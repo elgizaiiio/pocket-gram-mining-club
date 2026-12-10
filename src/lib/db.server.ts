@@ -43,7 +43,7 @@ export async function getSettings(): Promise<AppSettings> {
     community_url: s.community_url ?? "https://t.me/teslaiio",
     news_chat: s.news_chat ?? "@teslaiio",
     pay_address: s.pay_address ?? "UQBsqs-a8fVKoo-4qMSupT3GqG0CaGO2miO515gzhWD6DwqO",
-    ad_zone: s.ad_zone ?? "12319491",
+    ad_zone: s.ad_zone ?? "",
     ...(s.app_url ? { app_url: s.app_url } : {}),
   };
 }
