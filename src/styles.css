@@ -73,6 +73,8 @@
 
 :root {
   --radius: 1.25rem;
+  --ember-ground: oklch(0.19 0.025 35);
+  --ember-canvas: oklch(0.976 0.012 82 / 0.89);
 
   /* Neutrals */
   --ink: oklch(0.17 0.004 90);
@@ -184,7 +186,19 @@
 
 /* ---------- Page background ---------- */
 @utility app-bg {
-  background-color: var(--cream);
+  background-color: var(--ember-ground);
+  background-image: url("/__l5e/assets-v1/394bc353-019f-4483-89f6-ac0fd7571efe/ember-world.webp");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  & > main {
+    background: var(--ember-canvas);
+    min-height: 100dvh;
+    box-shadow: 0 0 64px var(--ember-ground);
+  }
+  &:not(:has(> main)) {
+    color: var(--cream);
+  }
 }
 
 /* ---------- iOS glass ---------- */

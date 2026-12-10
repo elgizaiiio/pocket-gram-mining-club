@@ -1,4 +1,5 @@
 import stallionAsset from "@/assets/ember-royal.webp.asset.json";
+import blazingStallionAsset from "@/assets/blazing-stallion.webp.asset.json";
 import type { Econ, Hue } from "./types";
 import { gameAsset } from "../game-assets";
 
@@ -18,7 +19,7 @@ export const FAMILY_NAMES = [
 
 export const familyImage = (family: number) => gameAsset(`/game/srv-${family}.webp`);
 export const COIN_IMAGE = stallionAsset.url;
-export const APP_LOGO = stallionAsset.url;
+export const APP_LOGO = blazingStallionAsset.url;
 
 /** Storage upgrades: how long servers keep mining before a claim is needed. */
 export const STORAGE_TIERS = [

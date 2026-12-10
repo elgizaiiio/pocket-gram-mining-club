@@ -46,3 +46,4 @@ use the editor.
 - Use the shared horse asset map for page logos and transparent crew art; keep notification recipients and production bot cutover owner-approved.
 
 - Apply the shared app-bg utility to all full-page views, using CDN-backed artwork to keep the visual background consistent.
+- Keep the burning logo in APP_LOGO separate from currency artwork so logo changes never alter currency presentation or values.
