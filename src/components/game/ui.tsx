@@ -92,7 +92,7 @@ export function Progress({ value, className, tone = "ink" }: { value: number; cl
 export function SectionTitle({ title, action, className }: { title: string; action?: ReactNode; className?: string }) {
   return (
     <div className={cn("mb-3 mt-7 flex items-end justify-between px-1", className)}>
-      <h2 className="text-[21px] font-semibold tracking-[-0.035em]">{title}</h2>
+      <h2 className="text-cream text-[21px] font-semibold tracking-[-0.035em]">{title}</h2>
       {action}
     </div>
   );
@@ -108,8 +108,8 @@ export function Pill({ children, className }: { children: ReactNode; className?:
 
 export function PageHeader({ eyebrow, title, sub }: { eyebrow: string; title: ReactNode; sub?: string }) {
   return (
-    <header className="animate-rise px-1 pb-3 pt-1">
-      <div className="eyebrow">{eyebrow}</div>
+    <header className="animate-rise px-1 pb-3 pt-1 text-cream">
+      <div className="eyebrow text-cream/80">{eyebrow}</div>
       <h1 className="display mt-1 text-[30px]">{title}</h1>
     </header>
   );

@@ -86,6 +86,11 @@ export function TopBar() {
 export function GameLayout({ children }: { children: ReactNode }) {
   return (
     <div className="app-bg min-h-[100dvh]">
+      <div className="flying-horses" aria-hidden="true">
+        {[0, 1, 2].map((horse) => (
+          <img key={horse} src={APP_LOGO} alt="" width={56} height={56} className="flying-horse object-contain" />
+        ))}
+      </div>
       <main className="mx-auto w-full max-w-[460px] px-4 pb-32">
         <TopBar />
         {children}

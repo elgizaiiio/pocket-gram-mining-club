@@ -74,7 +74,6 @@
 :root {
   --radius: 1.25rem;
   --ember-ground: oklch(0.19 0.025 35);
-  --ember-canvas: oklch(0.976 0.012 82 / 0.89);
 
   /* Neutrals */
   --ink: oklch(0.17 0.004 90);
@@ -192,13 +191,48 @@
   background-position: center;
   background-attachment: fixed;
   & > main {
-    background: var(--ember-canvas);
+    position: relative;
+    z-index: 1;
     min-height: 100dvh;
-    box-shadow: 0 0 64px var(--ember-ground);
+    background-image: linear-gradient(var(--ember-ground), transparent 45%), url("/__l5e/assets-v1/394bc353-019f-4483-89f6-ac0fd7571efe/ember-world.webp");
+    background-size: 100% 100vh;
+    background-position: center top;
+    background-attachment: fixed;
+  }
+  & > main .glass {
+    background: var(--glass-strong);
   }
   &:not(:has(> main)) {
     color: var(--cream);
   }
+}
+
+.flying-horses {
+  position: fixed;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.flying-horse {
+  position: absolute;
+  width: 56px;
+  height: 56px;
+  top: 18%;
+  left: -70px;
+  opacity: 0.7;
+  animation: horse-flight 22s linear infinite;
+}
+.flying-horse:nth-child(2) { top: 48%; animation-delay: -9s; animation-duration: 29s; width: 42px; height: 42px; }
+.flying-horse:nth-child(3) { top: 76%; animation-delay: -17s; animation-duration: 34s; width: 34px; height: 34px; }
+@keyframes horse-flight {
+  0% { transform: translate(0, 20px) rotate(-12deg); opacity: 0; }
+  10%, 85% { opacity: 0.65; }
+  50% { transform: translate(calc(50vw + 35px), -36px) rotate(-5deg); }
+  100% { transform: translate(calc(100vw + 140px), -10px) rotate(-12deg); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flying-horses { display: none; }
 }
 
 /* ---------- iOS glass ---------- */
