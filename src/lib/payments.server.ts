@@ -5,6 +5,7 @@ import { commentPayload, toNano } from "./game/ton-payload";
 import type { PaymentIntent, PaymentKind } from "./game/types";
 import { escapeHtml, tgApi } from "./telegram.server";
 import { SUPER_ADMINS } from "./game.server";
+import { notificationNames } from "./notification-recipients";
 
 export async function quote(tgId: number, kind: PaymentKind, item: string | null) {
   const econ = econFromConfig(await getConfig("economy"));
@@ -130,9 +131,9 @@ export async function verifyPending(onlyIds?: string[]) {
 export async function ownerChatIds() {
   const { data: owners } = await db().from("tln_admins").select("username").eq("role", "owner");
   const recipients = await getConfig<{ usernames?: string[] }>("notifications");
-  const names = recipients?.usernames?.length
-    ? recipients.usernames.map((name) => name.toLowerCase().replace(/^@/, ""))
-    : Array.from(new Set([...SUPER_ADMINS, ...(owners ?? []).map((o) => String(o.username).toLowerCase())]));
+  const names = notificationNames(recipients?.usernames,
+    [...SUPER_ADMINS, ...(owners ?? []).map((o) => String(o.username))]);
+  if (!names.length) return [];
   const { data } = await db()
     .from("tln_players")
     .select("tg_id")
