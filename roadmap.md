@@ -17,3 +17,5 @@
 - [x] تأكيد التوكن المحفوظ: @SilverStallionBot، لا يوجد رابط استقبال رسائل مفعّل؛ التشغيل ينتظر النشر.
 
 - [ ] إنشاء خمس شخصيات حصان مختلفة بدل تكرار الصورة نفسها، وتركيبها وفحصها.
+
+- [ ] Reconnect Telegram in the new workspace; previous workspace connections no longer apply.
