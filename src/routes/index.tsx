@@ -6,8 +6,7 @@ import { Button } from "@/components/ui/button";
 import { WatchAdButton } from "@/components/game/ad-button";
 import { usePay } from "@/components/game/payment";
 import { Coin, GlassCard, NotchStrip, Panel, Pill, Progress, SectionTitle, TintedObject } from "@/components/game/ui";
-import { claimMining, dailyCheckin, recordAdView } from "@/lib/game.functions";
-import { showRewardedAd } from "@/lib/ads";
+import { claimMining, dailyCheckin } from "@/lib/game.functions";
 import { COIN_IMAGE, familyImage } from "@/lib/game/catalog";
 import {
   activeServers,
@@ -62,8 +61,8 @@ function MinePage() {
   const { i: idx, playing, toggle } = useCycle(WORDS.length, 3400);
   const pay = usePay();
   const market = useQuery({ queryKey: ["talon-market"], queryFn: () => getTalonMarket(), staleTime: 60_000, refetchInterval: 300_000 });
-  const claim = useAction(async () => { await showRewardedAd(s?.settings.adZone); await recordAdView().catch(() => null); return claimMining(); }, { success: (r) => `+${fmtTalon(Number(r.amount), 6)} TALON claimed` });
-  const checkin = useAction(async () => { await showRewardedAd(s?.settings.adZone); return dailyCheckin(); }, {
+  const claim = useAction(() => claimMining(), { success: (r) => `+${fmtTalon(Number(r.amount), 6)} TALON claimed` });
+  const checkin = useAction(() => dailyCheckin(), {
     success: (r) => `Day ${r["streak"]} streak · +${fmtTalon(Number(r.amount), 4)} TALON`,
   });
   if (!s) return null;

@@ -36,3 +36,5 @@ use the editor.
 - Use the AI Gateway SDK only in server modules and preserve the source models for channel posts.
 - Authenticate the scheduler with the managed cron verifier before data changes or provider calls.
 - Never redirect the production Telegram bot or schedule to this project until the owner is ready to cut over.
+
+- Keep disabled advertising fail-closed: never load an ad SDK, invoke providers, or fabricate ad-view credits; normal claims call their authenticated services directly.

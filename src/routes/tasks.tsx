@@ -4,8 +4,7 @@ import { Check, ExternalLink, Globe, MessageCircle, MousePointerClick, Trophy } 
 import { Button } from "@/components/ui/button";
 import { WatchAdButton } from "@/components/game/ad-button";
 import { GlassCard, PageHeader, Panel, Pill, Progress, SectionTitle, TintedObject } from "@/components/game/ui";
-import { claimTask, recordAdView } from "@/lib/game.functions";
-import { showRewardedAd } from "@/lib/ads";
+import { claimTask } from "@/lib/game.functions";
 import { fmtDuration, fmtTalon } from "@/lib/game/format";
 import { nextUtcMidnight } from "@/lib/game/economy";
 import type { TaskView } from "@/lib/game/types";
@@ -76,7 +75,7 @@ function TaskRow({ t, onClaim, busy }: { t: TaskView; onClaim: (t: TaskView) => 
 function TasksPage() {
   const { data: s } = useGame();
   const now = useNow(1000);
-  const claim = useAction(async (t: TaskView) => { await showRewardedAd(s?.settings.adZone); await recordAdView().catch(() => null); return claimTask({ data: { taskId: t.id } }); }, {
+  const claim = useAction((t: TaskView) => claimTask({ data: { taskId: t.id } }), {
     success: (r) => `+${fmtTalon(Number(r.amount), 4)} TALON`,
   });
   if (!s) return null;

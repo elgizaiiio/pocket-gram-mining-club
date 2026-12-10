@@ -18,7 +18,6 @@ import { Button } from "@/components/ui/button";
 import { GameLayout, Splash } from "@/components/game/shell";
 import { PaymentProvider } from "@/components/game/payment";
 import { bootTelegram } from "@/lib/telegram-webapp";
-import { preloadInApp } from "@/lib/ads";
 import { useGame } from "@/lib/game/use-game";
 
 function NotFoundComponent() {
@@ -82,7 +81,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     scripts: [
       { src: "https://telegram.org/js/telegram-web-app.js?59" },
-      { src: "https://libtl.com/sdk.js", "data-zone": "12319491", "data-sdk": "show_12319491", async: true },
     ],
   }),
   shellComponent: RootShell,
@@ -124,8 +122,6 @@ function RootComponent() {
 
   useEffect(() => {
     bootTelegram();
-    const t = setTimeout(() => preloadInApp(), 3000);
-    return () => clearTimeout(t);
   }, []);
 
   return (
